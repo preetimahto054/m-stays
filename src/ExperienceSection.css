@@ -1,0 +1,62 @@
+.exp-section-container {
+  padding: 20px 40px 40px 40px;
+  font-family: sans-serif;
+}
+
+.exp-section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #222222;
+  margin-bottom: 20px;
+}
+
+.exp-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .exp-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 550px) {
+  .exp-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.exp-card {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.exp-image-box {
+  width: 100%;
+  aspect-ratio: 3 / 4; /* Portrait vertical rounded cards matching your images */
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.exp-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.exp-card:hover .exp-image {
+  transform: scale(1.04);
+}
+
+.exp-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222222;
+  margin: 0;
+  padding-left: 4px;
+}

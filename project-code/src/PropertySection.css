@@ -1,0 +1,162 @@
+.property-section-container {
+  max-width: 1280px;
+  margin: 30px auto;
+  padding: 0 40px;
+  font-family: sans-serif;
+}
+
+.section-grid-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #222222;
+  margin-bottom: 16px;
+}
+
+/* Horizontal Slider Line Grid */
+.property-horizontal-grid-scroller {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 20px !important; /* Spacing thodi badhai taaki cards premium dikhein */
+  overflow-x: auto !important;
+  padding-bottom: 15px;
+  scroll-behavior: smooth;
+}
+
+.property-horizontal-grid-scroller::-webkit-scrollbar {
+  height: 6px;
+}
+.property-horizontal-grid-scroller::-webkit-scrollbar-thumb {
+  background-color: #dddddd;
+  border-radius: 4px;
+}
+
+/* 1. FIXED WIDTH: Width ko 220px kiya taaki square format ban sake */
+.property-card-wrapper {
+  flex: 0 0 220px !important;
+  width: 220px !important;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 2. FIXED HEIGHT: Height badhai taaki photo chapti na dikhe */
+.card-image-canvas-box {
+  position: relative;
+  width: 100% !important;
+  height: 220px !important; /* Width ke barabar height kar di exact square look ke liye */
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.card-primary-pic {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  transition: transform 0.2s ease;
+}
+
+.property-card-wrapper:hover .card-primary-pic {
+  transform: scale(1.02);
+}
+
+/* Heart button layout */
+.card-heart-like-trigger {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  outline: none;
+}
+
+.heart-icon-svg {
+  width: 24px;
+  height: 24px;
+  fill: rgba(0, 0, 0, 0.5);
+  stroke: white;
+  stroke-width: 2;
+  transition: fill 0.2s ease;
+}
+
+.cherry-liked .heart-icon-svg {
+  fill: #ff385c !important;
+  stroke: #ff385c !important;
+}
+
+/* Guest Favourite Ribbon Badge */
+.guest-fav-ribbon {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: white;
+  color: #222222;
+  padding: 4px 8px;
+  border-radius: 14px;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Content metadata styling */
+.card-content-metadata-block {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.card-heading-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-heading-title-row h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #222222;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 170px; /* Title text limits according to smaller squares */
+}
+
+.card-star-metrics {
+  font-size: 13px;
+  font-weight: 600;
+  color: #222222;
+}
+
+.card-subtext-location {
+  font-size: 13px;
+  color: #717171;
+  margin: 0;
+}
+
+.card-pricing-duration-metric {
+  font-size: 13px;
+  color: #222222;
+  margin: 4px 0 0 0;
+}
+
+.light-duration {
+  font-weight: normal;
+  color: #717171;
+}
+
+/* Mobile View Responsive overrides */
+@media (max-width: 600px) {
+  .property-section-container {
+    padding: 0 20px;
+  }
+  .property-card-wrapper {
+    flex: 0 0 180px !important;
+    width: 180px !important;
+  }
+  .card-image-canvas-box {
+    height: 180px !important;
+  }
+}

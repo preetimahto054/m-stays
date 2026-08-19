@@ -1,0 +1,217 @@
+.bookings-main-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 40px 40px;
+  font-family: sans-serif;
+  min-height: 65vh;
+}
+
+.bookings-page-header {
+  margin-bottom: 32px;
+}
+
+.bookings-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #222222;
+  margin: 0 0 6px 0;
+}
+
+.bookings-subtitle {
+  font-size: 15px;
+  color: #717171;
+  margin: 0;
+}
+
+/* Dynamic success notification receipt banner matching theme layout configurations #969424 */
+.bookings-success-banner-alert {
+  background-color: #f6fff6;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+  padding: 16px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  line-height: 1.4;
+}
+
+.banner-ok-action-btn {
+  background-color: #15803d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* 3-Column Responsive Grid parameters for bookings data lists cards template */
+.bookings-list-grid-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .bookings-list-grid-layout {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .bookings-list-grid-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.booking-item-card-box {
+  background: white;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.booking-card-top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.booking-badge-tag {
+  font-size: 11px;
+  font-weight: bold;
+  color: #15803d;
+  background-color: #f0fdf4;
+  padding: 4px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.booking-id-stub {
+  font-size: 12px;
+  color: #717171;
+  font-weight: 600;
+}
+
+.booking-card-body-details h3 {
+  font-size: 18px;
+  color: #222222;
+  margin: 0 0 4px 0;
+}
+
+.bk-meta-location {
+  font-size: 14px;
+  color: #717171;
+  margin: 0;
+}
+
+.bk-card-divider {
+  border: 0;
+  border-top: 1px solid #ebebeb;
+  margin: 14px 0;
+}
+
+.bk-data-row-metrics {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.bk-data-row-metrics strong {
+  color: #717171;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.bk-data-row-metrics span {
+  color: #222222;
+  font-weight: 600;
+}
+
+.total-paid-highlight {
+  margin-top: 14px;
+  align-items: center;
+}
+
+.paid-accent-price {
+  font-size: 16px;
+  color: #969424 !important;
+  font-weight: 700 !important;
+}
+
+/* Cancel reservation trigger button style sheet matching warning styles red bounds */
+.booking-cancel-trigger-action-btn {
+  width: 100%;
+  background-color: transparent;
+  color: #c13515;
+  border: 1px solid #c13515;
+  border-radius: 8px;
+  padding: 10px 0;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.2s ease;
+}
+
+.booking-cancel-trigger-action-btn:hover {
+  background-color: #fff8f6;
+  box-shadow: 0 2px 8px rgba(193, 53, 21, 0.1);
+}
+
+/* Empty State Stylesheets fallbacks templates layout views nodes pointers */
+.bookings-empty-state-card {
+  text-align: center;
+  padding: 60px 20px;
+  border: 1px dashed #dddddd;
+  border-radius: 16px;
+  max-width: 500px;
+  margin: 40px auto 0 auto;
+}
+
+.empty-calendar-icon {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.bookings-empty-state-card h3 {
+  font-size: 18px;
+  color: #222222;
+  margin: 0 0 8px 0;
+}
+
+.bookings-empty-state-card p {
+  font-size: 14px;
+  color: #717171;
+  line-height: 1.4;
+  margin: 0 0 24px 0;
+}
+
+.bk-explore-btn {
+  background-color: #969424;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.bk-explore-btn:hover {
+  background-color: #7d7b1e;
+}

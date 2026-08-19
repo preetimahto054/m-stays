@@ -1,0 +1,170 @@
+/* ========================================================
+   ExperienceDetails.css - Supreme Theme Unified Sheet Fix
+   ======================================================== */
+
+.exp-details-page-root {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 20px 40px 60px 40px;
+  font-family: sans-serif;
+}
+
+/* --- FIXED: BACK TO EXPLORE THEMED BRAND BUTTON 🎯 --- */
+.exp-back-btn {
+  cursor: pointer;
+  padding: 8px 16px;
+  border: 1px solid #969424 !important; /* Brand border match line */
+  background: white;
+  color: #969424 !important; /* Text color change किया brand matching ke liye */
+  border-radius: 8px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  transition: all 0.2s ease;
+}
+
+.exp-back-btn:hover {
+  background-color: #969424 !important; /* Hover karte hi color swap theme flow */
+  color: #ffffff !important;
+  box-shadow: 0 4px 10px rgba(150, 148, 36, 0.2);
+}
+
+/* --- 4 IMAGES IN A FLAT ROW WITH BACKGROUND SOFT TINT GLOW --- */
+.exp-images-collage-grid {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  gap: 16px !important;
+  height: 250px !important;
+  width: 100% !important;
+  margin-bottom: 35px !important;
+}
+
+.collage-frame-node {
+  flex: 1 !important;
+  height: 100% !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  cursor: pointer !important;
+  position: relative !important;
+  background-color: #969424 !important; /* FIXED: Photo ke background container me direct color inject kiya */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+}
+
+.collage-frame-node img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block;
+  transition: all 0.4s ease !important;
+}
+
+/* --- BACKGROUND GLOW LIFTS MOVEMENT --- */
+.collage-frame-node:hover {
+  transform: translateY(-6px) scale(1.02) !important;
+  /* Fixed: Photo ke upar se parat hatakar niche kaddak greenish neon shadow ring lock ki */
+  box-shadow: 0 12px 24px rgba(150, 148, 36, 0.45) !important;
+}
+
+.collage-frame-node:hover img {
+  transform: scale(1.04) !important;
+  opacity: 0.88 !important; /* Fixed: Hover par photo thodi fade hogi taaki background green soft chamak dikhe */
+}
+
+/* --- DESKTOP DATA LAYOUT SPLIT ROW --- */
+.exp-info-split-row {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  align-items: flex-start !important;
+  gap: 50px !important;
+  margin-top: 25px !important;
+  width: 100% !important;
+}
+
+.exp-left-content {
+  flex: 1.8 !important;
+}
+
+.exp-right-sidebar {
+  flex: 1 !important;
+  min-width: 325px !important;
+}
+
+/* --- SIDEBAR BOOKING CARD STYLING --- */
+.booking-sidebar-card {
+  border: 1px solid #e2e2e2 !important;
+  border-radius: 16px !important;
+  padding: 24px !important;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.06) !important;
+  background: #ffffff !important;
+  text-align: center !important;
+}
+
+/* --- FIXED: PREMIUM #969424 THEMED BOOK TICKETS ONLINE BUTTON 🎯 --- */
+.book-btn-main {
+  width: 100% !important;
+  background-color: #969424 !important; /* Sleek black hatakar brand tone lock kiya */
+  color: #ffffff !important;
+  padding: 14px 0 !important;
+  border: none !important;
+  border-radius: 8px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  box-shadow: 0 4px 10px rgba(150, 148, 36, 0.2) !important;
+}
+
+.book-btn-main:hover {
+  background-color: #7b791c !important; /* Micro deep dark green focus highlight on hover */
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 16px rgba(150, 148, 36, 0.35) !important;
+}
+
+.book-btn-main:active {
+  transform: translateY(1px) !important;
+}
+
+/* ========================================================
+   --- ULTRA RESPONSIVE MEDIA QUERIES MOBILE VIEWS ---
+   ======================================================== */
+@media (max-width: 768px) {
+  .exp-details-page-root {
+    padding: 15px 20px 40px 20px !important;
+  }
+
+  .exp-images-collage-grid {
+    display: flex !important;
+    overflow-x: auto !important;
+    gap: 12px !important;
+    height: 180px !important;
+    margin-bottom: 25px !important;
+    padding-bottom: 8px;
+    scroll-behavior: smooth;
+  }
+
+  .exp-images-collage-grid::-webkit-scrollbar {
+    height: 4px;
+  }
+  .exp-images-collage-grid::-webkit-scrollbar-thumb {
+    background: #dddddd;
+    border-radius: 4px;
+  }
+
+  .collage-frame-node {
+    flex: 0 0 160px !important;
+    width: 160px !important;
+    height: 100% !important;
+  }
+
+  .exp-info-split-row {
+    flex-direction: column !important;
+    gap: 30px !important;
+  }
+
+  .exp-right-sidebar {
+    width: 100% !important;
+    min-width: 100% !important;
+  }
+}

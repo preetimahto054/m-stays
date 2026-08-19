@@ -1,0 +1,286 @@
+/* ========================================================
+   AdminPanel.css - Fully Consolidated Clean Production Sheet
+   ======================================================== */
+
+.admin-page-root {
+  background-color: #f7f7f7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-main-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px;
+  width: 100%;
+  flex: 1;
+}
+
+.admin-main-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #222222;
+  margin: 0 0 6px 0;
+}
+
+.admin-sub {
+  font-size: 14px;
+  color: #717171;
+  margin: 0 0 35px 0;
+}
+
+/* --- FORMS WRAPPERS GRID --- */
+.admin-grid-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(48%, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.admin-card-box {
+  background: #ffffff;
+  border: 1px solid #e2e2e2;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.04);
+}
+
+.admin-card-box h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  color: #222222;
+}
+
+.admin-card-box hr {
+  border: 0;
+  border-top: 1px solid #ebebeb;
+  margin-bottom: 20px;
+}
+
+/* --- FORM COMPONENTS FIELDS --- */
+.admin-form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.admin-input-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #222222;
+}
+
+.admin-input-group input,
+.admin-input-group select {
+  padding: 11px 14px;
+  border: 1px solid #b0b0b0;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background-color: #ffffff;
+  transition: border-color 0.2s;
+}
+
+.admin-input-group input:focus,
+.admin-input-group select:focus {
+  border-color: #222222;
+}
+
+.admin-input-row-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.admin-images-fields-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* --- BUTTONS & ALERTS --- */
+.admin-submit-btn {
+  background-color: #969424;
+  color: #ffffff;
+  padding: 13px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 8px;
+}
+
+.admin-submit-btn:hover {
+  background-color: #7b791c;
+}
+
+.admin-success-alert {
+  background-color: #e6f4ea;
+  color: #137333;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* --- DATABASE BOTTOM VIEWS --- */
+.admin-bottom-database-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(48%, 1fr));
+  gap: 24px;
+}
+
+.admin-manage-table-card {
+  background: #ffffff;
+  border: 1px solid #e2e2e2;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.04);
+}
+
+/* FIXED SWAP LAYOUT: Users aur bookings panel ko full grid row par bandhne wali styling classes */
+.full-width-table-card {
+  grid-column: 1 / -1 !important;
+}
+
+.admin-manage-table-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+  color: #222222;
+}
+
+/* --- CORE TABLES STYLING --- */
+.table-responsive-scrollbox {
+  overflow-x: auto;
+  width: 100%;
+}
+
+.admin-core-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+
+.admin-core-data-table th {
+  background-color: #f7f7f7;
+  color: #717171;
+  font-weight: 600;
+  padding: 12px;
+  border-bottom: 1px solid #ebebeb;
+}
+
+.admin-core-data-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #ebebeb;
+  vertical-align: middle;
+}
+
+.table-row-thumb-pic {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.table-badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.category-badge {
+  background-color: #555555;
+}
+
+.price-badge {
+  background-color: #969424;
+}
+
+.table-action-buttons-row {
+  display: flex;
+  gap: 8px;
+}
+
+.tb-btn {
+  padding: 6px 12px;
+  border: 1px solid #b0b0b0;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #ffffff;
+  transition: all 0.2s;
+}
+
+.tb-edit-btn:hover {
+  border-color: #222222;
+  background-color: #f7f7f7;
+}
+
+.tb-delete-btn {
+  color: #c13515;
+  border-color: #ffeef0;
+  background-color: #fff5f6;
+}
+
+.tb-delete-btn:hover {
+  background-color: #ffeef0;
+}
+
+/* --- ACTIVE REGISTERED USERS COMPACT STUB --- */
+.admin-users-list-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+}
+
+.admin-user-row-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #ebebeb;
+  border-radius: 10px;
+  background-color: #fafafa;
+}
+
+.user-avatar-icon {
+  font-size: 24px;
+}
+
+.user-details-stub {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.user-details-stub strong {
+  font-size: 14px;
+  color: #222222;
+}
+
+.user-details-stub p {
+  margin: 0;
+  font-size: 12px;
+  color: #717171;
+}
+
+.highlight-username {
+  color: #969424;
+  font-weight: 600;
+}

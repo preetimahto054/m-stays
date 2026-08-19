@@ -1,0 +1,148 @@
+.auth-overlay-dim {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Background dim black look */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000; /* Dropdown elements se upar render hoga strictly */
+  font-family: sans-serif;
+}
+
+.auth-modal-card {
+  background-color: white;
+  width: 100%;
+  max-width: 450px;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+  position: relative;
+  /* Premium pop-up feel animations */
+  animation: modal-fade-up 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.15);
+}
+
+@keyframes modal-fade-up {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.auth-close-btn {
+  position: absolute;
+  top: 22px;
+  left: 24px;
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #222222;
+  font-weight: bold;
+}
+
+.auth-modal-title {
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  color: #222222;
+  margin: 0 0 16px 0;
+}
+
+.auth-title-divider {
+  border: 0;
+  border-top: 1px solid #ebebeb;
+  margin: 0 -30px 24px -30px; /* full layout boundary extensions */
+}
+
+.auth-form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-input-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #222222;
+}
+
+.auth-input-group input {
+  padding: 12px;
+  border: 1px solid #b0b0b0;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  color: #222222;
+  transition: border-color 0.2s;
+}
+
+.auth-input-group input:focus {
+  border-color: #222222;
+}
+
+/* Custom Message Boxes for success & errors messages overlays */
+.auth-response-message {
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.auth-response-message.error {
+  background-color: #fff8f6;
+  color: #c13515;
+  border: 1px solid #fecbc0;
+}
+
+.auth-response-message.success {
+  background-color: #f6fff6;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+
+/* Continue Submit Button themed with #969424 */
+.auth-submit-action-btn {
+  background-color: #969424;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 0;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.2s;
+}
+
+.auth-submit-action-btn:hover {
+  background-color: #7d7b1e;
+}
+
+.auth-toggle-footer-text {
+  font-size: 14px;
+  color: #222222;
+  text-align: center;
+  margin: 20px 0 0 0;
+}
+
+/* Interactive custom anchor switch options tags */
+.auth-switch-link {
+  color: #969424;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}

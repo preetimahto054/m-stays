@@ -1,0 +1,384 @@
+/* ======================================================= */
+/* --- 1. BASE LAPTOP / DESKTOP LAYOUT CONFIGURATION ---   */
+/* ======================================================= */
+.pd-page-root {
+  max-width: 1280px; /* Width thodi badhaye taaki screen aur khuli dikhe */
+  margin: 0 auto;
+  padding-bottom: 50px;
+  font-family: sans-serif;
+}
+
+.pd-nav-strip {
+  padding: 20px 40px 10px 40px;
+}
+
+.pd-back-btn {
+  cursor: pointer;
+  padding: 8px 16px;
+  border: 1px solid #dddddd;
+  background: white;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #222222;
+  transition: background 0.2s ease;
+}
+
+.pd-back-btn:hover {
+  background-color: #f7f7f7;
+}
+
+/* Core Two-Column Split Layout Grid */
+.pd-split-layout {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr; /* Left side image area ko bada spacing diya */
+  gap: 40px; /* Gap balanced rakha taaki card corner me stretch ho sake */
+  padding: 10px 40px 40px 40px;
+}
+
+.pd-left-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.pd-main-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #222222;
+  margin: 0 0 8px 0;
+}
+
+.pd-meta-row {
+  font-size: 15px;
+  color: #717171;
+  margin: 0 0 24px 0;
+}
+
+/* --- DESKTOP 3-IMAGES COLLAGE GRIDS --- */
+.pd-images-collage-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 8px;
+  height: 420px;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+.pd-large-main-frame,
+.pd-small-img-holder {
+  cursor: pointer;
+}
+
+.pd-large-main-frame img,
+.pd-small-img-holder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.2s ease;
+}
+
+.pd-large-main-frame img:hover,
+.pd-small-img-holder img:hover {
+  opacity: 0.9;
+}
+
+/* Right side vertical row stacking container */
+.pd-small-sub-frames-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  width: 100%;
+}
+
+/* Fixed Equal Halves parameters calculation logic for secondary images */
+.pd-small-img-holder {
+  flex: 1;
+  height: calc(
+    50% - 4px
+  ); /* Vertical center se exact standard 50% split balance locks */
+  overflow: hidden;
+}
+
+.pd-section-subheading {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222222;
+  margin: 20px 0 16px 0;
+}
+
+.pd-facilities-bullet-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.pd-facility-item {
+  font-size: 15px;
+  color: #484848;
+}
+
+/* ======================================================= */
+/* --- 2. RIGHT SIDEBAR STICKY RESERVATION PANEL ---      */
+/* ======================================================= */
+.pd-right-sidebar-sticky {
+  position: sticky;
+  top: 110px;
+  height: fit-content;
+}
+
+.pd-booking-card-box {
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  background: white;
+}
+
+.pd-card-head-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.pd-card-head-row h3 {
+  font-size: 22px;
+  color: #222222;
+  margin: 0;
+}
+
+.pd-light-label {
+  font-size: 14px;
+  font-weight: normal;
+  color: #717171;
+}
+
+.pd-rating-badge {
+  font-size: 14px;
+  font-weight: 700;
+  color: #222222;
+}
+
+.pd-form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pd-dates-grid-split {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pd-input-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pd-input-block label {
+  font-size: 11px;
+  font-weight: 800;
+  color: #222222;
+}
+
+.pd-input-block input,
+.pd-input-block select {
+  padding: 11px;
+  border-radius: 8px;
+  border: 1px solid #b0b0b0;
+  font-size: 13px;
+  outline: none;
+  font-family: sans-serif;
+}
+
+.pd-input-block select {
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.pd-card-divider {
+  border: 0;
+  border-top: 1px solid #ebebeb;
+  margin: 10px 0;
+}
+
+.pd-total-price-calculation-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  font-weight: bold;
+  color: #222222;
+}
+
+.pd-calculated-amount {
+  font-size: 18px;
+  color: #969424; /* Official Brand Color match codes */
+}
+
+.pd-success-alert-banner {
+  background-color: #f6fff6;
+  color: #15803d;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid #bbf7d0;
+  line-height: 1.4;
+}
+
+.pd-submit-reserve-btn {
+  width: 100%;
+  background-color: #969424;
+  color: white;
+  padding: 14px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.pd-submit-reserve-btn:hover {
+  background-color: #7d7b1e;
+}
+
+.pd-not-found {
+  padding: 100px;
+  text-align: center;
+  font-family: sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* ======================================================= */
+/* --- 3. MEDIUM DEVICE INTERMEDIATE BREAKPOINTS ---       */
+/* ======================================================= */
+@media (max-width: 900px) {
+  .pd-split-layout {
+    grid-template-columns: 1fr;
+    padding: 10px 20px 20px 20px;
+  }
+}
+
+/* ======================================================= */
+/* --- 4. PHONE DEVICE ABSOLUTE PERFECT RESPONSIVE ---    */
+/* ======================================================= */
+@media (max-width: 600px) {
+  .pd-main-title {
+    font-size: 24px;
+  }
+
+  .pd-nav-strip {
+    padding: 15px 20px 5px 20px;
+  }
+
+  .pd-split-layout {
+    grid-template-columns: 1fr !important;
+    padding: 10px 8px 20px 8px !important; /* Large margins reduced to 8px to prevent sidebar cropping loops */
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .pd-left-column {
+    width: 100% !important;
+    overflow: hidden;
+  }
+
+  /* SYMMETRIC PHONE COLLAGE: Keeps identical desktop 3-image layout proportions on tiny mobile displays */
+  .pd-images-collage-grid {
+    display: grid !important;
+    grid-template-columns: 2fr 1fr !important;
+    gap: 6px !important;
+    height: 180px !important; /* Compact balanced smartphone layout heights boundaries */
+    width: 100% !important;
+    box-sizing: border-box !important;
+    margin-bottom: 20px;
+  }
+
+  .pd-large-main-frame {
+    width: 100%;
+    height: 100%;
+  }
+
+  .pd-small-sub-frames-column {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 6px !important;
+    height: 100% !important;
+    width: 100% !important;
+  }
+
+  .pd-small-img-holder {
+    flex: 1 !important;
+    height: calc(
+      50% - 3px
+    ) !important; /* Perfect vertical split halves on tiny dimensions screens without hiding elements */
+  }
+
+  .pd-dates-grid-split {
+    grid-template-columns: 1fr !important; /* Inputs vertical column blocks stacks inside phone dimensions layers */
+    gap: 12px;
+  }
+
+  .pd-facilities-bullet-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ======================================================= */
+/* --- 5. IMAGE EXPANSION CENTER POPUP MODAL OVERLAYS --- */
+/* ======================================================= */
+.pd-image-popup-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85); /* Black translucent layer back */
+  z-index: 3000; /* Dropdown elements se upar render tracking lock */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pd-modal-content {
+  position: relative;
+  max-width: 85%;
+  max-height: 85%;
+}
+
+.pd-modal-content img {
+  width: 100%;
+  height: auto;
+  max-height: 75vh;
+  border-radius: 12px;
+  object-fit: contain;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.pd-close-modal-btn {
+  position: absolute;
+  top: -45px;
+  right: 0;
+  background-color: #969424;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.pd-close-modal-btn:hover {
+  background-color: #7d7b1e;
+}

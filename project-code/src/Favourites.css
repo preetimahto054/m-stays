@@ -1,0 +1,169 @@
+.favourites-page-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 40px 40px;
+  font-family: sans-serif;
+  min-height: 60vh;
+}
+
+.fav-page-header {
+  margin-bottom: 32px;
+}
+
+.fav-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #222222;
+  margin: 0 0 6px 0;
+}
+
+.fav-subtitle {
+  font-size: 15px;
+  color: #717171;
+  margin: 0;
+}
+
+/* 4 Column Results layout grid systems */
+.favourites-grid-layout {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 950px) {
+  .favourites-grid-layout {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 700px) {
+  .favourites-grid-layout {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .favourites-grid-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fav-property-card {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.fav-img-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.fav-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.2s ease;
+}
+
+.fav-property-card:hover img {
+  transform: scale(1.02);
+}
+
+.fav-remove-heart-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+  transition: transform 0.1s ease;
+}
+
+.fav-remove-heart-btn:hover {
+  transform: scale(1.2);
+}
+
+.fav-info-box {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.fav-info-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.fav-info-header-row h4 {
+  margin: 0;
+  font-weight: 600;
+  color: #222222;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 80%;
+}
+
+.fav-location-sub {
+  font-size: 13px;
+  color: #717171;
+  margin: 0;
+}
+
+.fav-meta-price {
+  font-size: 14px;
+  color: #222222;
+  margin: 4px 0 0 0;
+}
+
+/* Empty State Card layout */
+.fav-empty-state-card {
+  text-align: center;
+  padding: 60px 20px;
+  border: 1px dashed #dddddd;
+  border-radius: 16px;
+  max-width: 500px;
+  margin: 40px auto 0 auto;
+}
+
+.empty-heart-icon {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.fav-empty-state-card h3 {
+  font-size: 18px;
+  color: #222222;
+  margin: 0 0 8px 0;
+}
+
+.fav-empty-state-card p {
+  font-size: 14px;
+  color: #717171;
+  line-height: 1.4;
+  margin: 0 0 24px 0;
+}
+
+.fav-explore-btn {
+  background-color: #969424; /* Official Brand Color */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.fav-explore-btn:hover {
+  background-color: #7d7b1e;
+}
