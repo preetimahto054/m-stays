@@ -1,16 +1,17 @@
-# React + Vite
+# 🏨 MahtoStays - Premium Rental & Experience Simulator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A highly interactive and modular single-page vacation rental and local experiences booking simulator application built using the power of React.js architecture.
 
-Currently, two official plugins are available:
+## 🚀 Key Features Included
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dynamic Navigation:** Multi-route structure handled smoothly via React Router loops.
+- **Admin HQ Central Command:** Robust multi-field forms for full CRUD control (Add, Edit, Delete listings) with custom 4-image array managers.
+- **User Dashboard:** Separate login module tracking real-time user authentication logs, persistent likes/favourites counters, and dynamic voucher confirmations.
+- **Ultra-Responsive Styling:** Completely optimized with clean hardware-accelerated fluid movements and layout structural media queries breakpoints for seamless phone view presentation.
 
-## React Compiler
+## 🛠️ Tech Stack Employed
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend Core:** React.js (Functional components & hooks synchronization)
+- **Routing Engine:** React Router (Single-page view matrices parameters mapping)
+- **Data Persistence Tier:** Custom browser adapters via LocalStorage (Crash-free session logs storage disk)
+- **Styling Architecture:** Consolidated modular HTML-integrated CSS (Zero inline খichdi)
